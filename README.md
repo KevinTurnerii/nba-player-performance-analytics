@@ -93,5 +93,3 @@ The original source workbook is not included in this repository. The saved dashb
 ## Tools and skills
 
 R / RStudio, tidyverse, dplyr, ggplot2, ggcorrplot, factoextra, PCA, K-means and Power BI. This project demonstrates exploratory analysis, composite metric design, feature scaling, dimensionality reduction, clustering, visualization and interpretation.
-
-The [earlier dashboard-only implementation](https://github.com/KevinTurnerii/NBA-2023-Playoff-Player-Performance) remains part of the project history.
