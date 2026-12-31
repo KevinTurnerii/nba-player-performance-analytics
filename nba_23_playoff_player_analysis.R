@@ -10,7 +10,8 @@ library(ggrepel)
 
 
 # Set File Path
-file_path <- "C:/Users/kevin/OneDrive/Desktop/Data Analysis Projects/data sets/NBA 2023 Playoff Data Analysis.xlsx"
+file_path <- Sys.getenv("NBA_PLAYOFF_WORKBOOK", unset = "data/NBA_2023_Playoff_Data_Analysis.xlsx")
+if (!file.exists(file_path)) stop("Provide the original permitted workbook using NBA_PLAYOFF_WORKBOOK.")
 
 # Read the Excel file
 playoff_totals <- read_excel(file_path, sheet = "Playoff Totals")
@@ -338,5 +339,6 @@ ggplot(playoff_totals_pca, aes(x = PC1, y = PC2, color = Cluster_Label, label = 
   theme(plot.title = element_text(size = 16, face = "bold", hjust = 0.5),
         plot.subtitle = element_text(size = 12, face = "bold", hjust = 0.5),
         legend.title = element_text(face = "bold"))
+
 
 
